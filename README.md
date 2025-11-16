@@ -72,6 +72,9 @@ You can download the latest Linux builds under the [Releases](https://github.com
 - **.deb:** The intended format for Debian based distributions
 - **.rpm:** The intended format for Fedora based distributions
 
+Some distributions have packages:
+- **Arch Linux:** Install the [winboat](https://aur.archlinux.org/packages/winboat) package from AUR.
+
 ## Known Issues About Container Runtimes
 
 - Podman is **unsupported** for now
